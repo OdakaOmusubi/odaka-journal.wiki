@@ -4,6 +4,11 @@ Welcome to the odaka-journal wiki!
 
 - https://github.com/OdakaOmusubi/odaka-journal
 
+# オンボーディング
+
+- [ ] Git使えるように
+- [ ] Gitクライアント
+
 # resources
 
 ## firebase
