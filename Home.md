@@ -18,6 +18,10 @@ Welcome to the odaka-journal wiki!
 
 # resources
 
+## tutorials
+- [ToDoリストを作りながら学習しよう！ \| 基礎から学ぶ Vue\.js](https://cr-vue.mio3io.com/tutorials/todo.html#%E5%AE%8C%E6%88%90%E5%BD%A2)
+- [Vue\.js＋Firebaseで認証付きチャット \| 基礎から学ぶ Vue\.js](https://cr-vue.mio3io.com/tutorials/firebase.html#firebase-%E3%81%A8%E3%81%AF%EF%BC%9F)
+
 ## firebase
 - [FirebaseでWebチャットアプリをデプロイするまで（1時間コース） \- Qiita](https://qiita.com/st5757/items/9e651e8cffaa90681426)
 - [Firebase Web Codelab](https://codelabs.developers.google.com/codelabs/firebase-web/#0)
